@@ -16,7 +16,7 @@
 		<dependency>
 			<groupId>org.mozilla</groupId>
 			<artifactId>rhino</artifactId>
-			<version>1.7R3</version>
+			<version>1.7.14.1</version>
 		</dependency>
 		<dependency>
 			<groupId>javax.servlet</groupId>
@@ -96,7 +96,7 @@
 	</pluginRepositories>
 
 	<properties>
-		<tapestry-release-version>5.3</tapestry-release-version>
+		<tapestry-release-version>5.8.2</tapestry-release-version>
 		<project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
 		<project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
 	</properties>
